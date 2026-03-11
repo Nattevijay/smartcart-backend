@@ -8,7 +8,11 @@
         <outputRelativeToContentRoot value="true" />
         <module name="config-server" />
       </profile>
+<<<<<<< Updated upstream
       <profile name="Annotation profile for api-gateway" enabled="true">
+=======
+      <profile name="Annotation profile for order-service" enabled="true">
+>>>>>>> Stashed changes
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
@@ -16,6 +20,12 @@
           <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar" />
         </processorPath>
         <module name="api-gateway" />
+<<<<<<< Updated upstream
+=======
+        <module name="product-service" />
+        <module name="order-service" />
+        <module name="user-service" />
+>>>>>>> Stashed changes
         <module name="eureka-server" />
       </profile>
     </annotationProcessing>
@@ -25,6 +35,12 @@
       <module name="api-gateway" options="-parameters" />
       <module name="config-server" options="-parameters" />
       <module name="eureka-server" options="-parameters" />
+<<<<<<< Updated upstream
+=======
+      <module name="order-service" options="-parameters" />
+      <module name="product-service" options="-parameters" />
+      <module name="user-service" options="-parameters" />
+>>>>>>> Stashed changes
     </option>
   </component>
 </project>

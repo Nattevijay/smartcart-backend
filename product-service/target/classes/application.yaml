@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: product-service
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/product_database
+    username: root
+    password: 21082001@Vijay
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    database-platform: org.hibernate.dialect.MySQLDialect
+
+  rabbitmq:
+    host: localhost
+    port: 5672
+
+rabbit:
+  activity:
+    queue: "activity.queue"
+    exchange: "activity.exchange"
+    routingKey: "activity.routingKey"
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka
+
+server:
+  port: 8083
